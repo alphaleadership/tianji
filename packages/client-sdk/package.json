@@ -24,7 +24,7 @@
   "devDependencies": {
     "@hey-api/openapi-ts": "^0.42.1",
     "@testing-library/dom": "^10.0.0",
-    "happy-dom": "15.11.6",
+    "happy-dom": "21.0.4",
     "msw": "2.10.4",
     "typescript": "^5.4.5",
     "vitest": "~3.0.8"
